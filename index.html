@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Ken - Full Stack Developer Portfolio</title>
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <header>
+      <div class="container">
+        <a href="#" class="logo">Ken</a>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link active" data-section="home">Home</a>
+          <a href="#services" class="nav-link" data-section="services">Services</a>
+          <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          <a href="#education" class="nav-link" data-section="education">Education</a>
+          <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+      <div class="container">
+        <div class="home-content">
+          <div class="home-text">
+            <h1>Hi, I'm <span>Ken</span></h1>
+            <h2 class="typing-text">I'm a <span id="typed-text"></span></h2>
+            <p>
+              Passionate full-stack developer with expertise in creating modern, responsive web applications. Let's build something amazing together!
+            </p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/ken.aikawa07" class="social-link" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://github.com/kenwhat" class="social-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://discord.com/channels/@me/1454814155532931207" class="social-link" title="Discord"><i class="fa-brands fa-discord"></i></a>
+              <a href="https://www.instagram.com/kenwnnabe.urs/" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+          </div>
+          <div class="home-img">
+            <div class="img-wrapper">
+              <img src="profile.png" alt="Ken's Portrait" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fas fa-code"></i>
+            <h3>Web Development</h3>
+            <p>Building responsive and modern websites using latest technologies and best practices.</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Mobile Development</h3>
+            <p>Creating mobile-first applications that work seamlessly across all devices.</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-paint-brush"></i>
+            <h3>UI/UX Design</h3>
+            <p>Designing beautiful and intuitive interfaces with excellent user experience.</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-database"></i>
+            <h3>Backend Development</h3>
+            <p>Building scalable and secure backend systems with modern architectures.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <div class="skill-header">
+              <h4>HTML/CSS</h4>
+              <span class="skill-level">95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <h4>JavaScript</h4>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <h4>React</h4>
+              <span class="skill-level">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <h4>Node.js</h4>
+              <span class="skill-level">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Bachelor of Science in Information Technology</h3>
+              <p class="timeline-date">2020 - 2024</p>
+              <p>University Name - Comprehensive knowledge in software development and computer science fundamentals.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Web Development Certification</h3>
+              <p class="timeline-date">2021 - 2022</p>
+              <p>Online Platform - Full-stack web development with modern frameworks and tools.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>AWS Certified Solutions Architect</h3>
+              <p class="timeline-date">2023</p>
+              <p>Cloud architecture and deployment solutions certification.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Senior Developer</h3>
+              <p class="timeline-date">2023 - Present</p>
+              <p>Tech Company - Leading development team and architecting scalable web applications.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Full Stack Developer</h3>
+              <p class="timeline-date">2021 - 2023</p>
+              <p>Software Solutions Inc - Developed and maintained multiple production applications.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Junior Developer</h3>
+              <p class="timeline-date">2020 - 2021</p>
+              <p>Web Agency - Started career building responsive websites and learning modern frameworks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-wrapper">
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="submitBtn">
+                <span id="btnText">Send Message</span>
+                <span id="btnLoader" style="display: none;"><i class="fas fa-spinner fa-spin"></i></span>
+              </button>
+              <div id="formMessage" class="form-message"></div>
+            </form>
+          </div>
+          <div class="contact-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Address</h4>
+                <p>Davao, Philippines</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>+63 0907-718-5429</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>kcrismas78@.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Ken. All rights reserved. | Designed with <i class="fas fa-heart"></i> by Ken</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
